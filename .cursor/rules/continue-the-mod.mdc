@@ -1,0 +1,40 @@
+---
+description: Handoff for continuing the Terraria novel mod. Read before bible, design, or code work.
+alwaysApply: true
+---
+
+# Continue Chuanning's Terraria mod
+
+Chuanning owns this project. Chats stay in English. Story-bible files and future mod text stay in Chinese. There is no game code yet. Local Cursor chats do not follow the account to another PC. This rule and `design/story-bible/` do, once that copy of the repo is on the machine.
+
+## Do this next
+
+The standing task is the story bible. Finish summarizing before designing or coding, unless Chuanning explicitly asks to design.
+
+Read `design/story-bible/总览.md` first, then only the volume folders it says are in scope. As of this handoff, Volume 1 is frozen through chapter 76. Volume 2 is written through chapter 8 《选择》. Next is Volume 2 chapter 9 《努力的回报》, a paid image chapter. Catalog id from the index pass: `https://book.sfacg.com/vip/c/6514654/`. Confirm the on-page title before writing. Still unread after that, if the catalog has not moved: 6517699 《魔药与梦》, 6520999 《拯救美女沐恩》, 6524763 《真主角的登场》. Re-check `https://book.sfacg.com/Novel/540307/MainIndex/` when a title does not match.
+
+Write the new chunk only under `design/story-bible/Volume2/`. One file per long chapter, in the shape of `v02-08.md`. Then update that folder's `world.md`, `characters.md`, `foreshadowing.md`, and `本卷范围.md`, plus the progress lines in `总览.md`, only after the chunk is actually written. Anything not listed there still follows Volume 1. These chapters are often 6,000–10,000 characters. Read only what you can grasp fully, and stop on a scene boundary.
+
+## Source, and what stays out of the repo
+
+The purchased book is `https://book.sfacg.com/Novel/540307/`. Do not use shuhaoxs.com. Chuanning logs in on the browser of the machine you are using. The Cursor account does not carry that login. Do not ask for, type, or store the password.
+
+The bible is summary only. Do not save chapter prose, paid-chapter images, or reading screenshots in the repo. Do not scrape, bulk-download, or bypass a captcha or paywall. A public release needs the author's permission. Local play does not.
+
+## How to read a paid chapter
+
+Use the IDE browser. Lock the tab, open the vip URL, and wait until `img[src*="getChapPic"]` has `naturalHeight > 500`. Slice that loaded image onto a fixed `#readboard`: two columns, source band about 1450–1550 px, column width about 460–520 px, with a slight overlap, then screenshot `#readboard`. Pinyin sits above every line, so the image is much taller than the prose. A full-page shot of a multi-thousand-pixel image is not readable. Zoom a crop when a watermark hides a name. Volume 1 chapters 1–70 are free HTML in `#ChapterBody`; fetch those two at a time. Unlock the browser after the chunk is written.
+
+## Facts to keep distinct
+
+Unread payoffs stay 未知. A later volume records its corrections in its own folder and does not rewrite an earlier volume. A real misreading inside one volume may still be fixed there. Implementing volume N may open only `总览.md` and `Volume1` through `VolumeN`.
+
+Keep separate spellings: 利奥波特 vs one slip 奥利波特; 贝尔兰德 / 贝儿兰德; 圣玛丽卡 / 圣玛利亚 / 圣玛丽亚; 爱丽儿 vs one slip 爱丽丝; 龙蜒草 vs 龙涎草. Do not merge 二王子 with 塞莉希亚的「愚蠢的好哥哥」, or 安 with the flower-robed buyer, until the text says so. Do not fill 吾的■■■■. Keep both 熔世之神 (the prayer) and 融世之神 (the black book, chapter 73). Keep both of 安's closing lines: she seems unable to hurt him, and she will bring him back forever. Her 「我爱你哦」 is not the village compulsion.
+
+The combat mod may record captivity, oaths, drugs, and the consequences of a fight. Do not turn intimate coercion into a playable procedure. Chuanning does the art and music. Code uses placeholder assets. Target tModLoader 1.4.4. Chinese strings use zh-Hans.
+
+## If he asks to design the first phase
+
+These constraints are already his, from 2026-11-21. A longer draft was answered in a local chat and was not accepted. Do not treat that draft as decided.
+
+Vanilla bosses and progression stay. The novel is added beside them. This phase starts when the player enters the world and ends with a Love God fight after the Eater of Worlds and before Skeletron. Victory is surviving for a time. The god is not killed. The shade fight stays, because the dagger art and shadow step come from her. Ignore 刀疤山贼. Do not add lake-lord fights.
